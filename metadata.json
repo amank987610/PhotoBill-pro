@@ -1,0 +1,6 @@
+{
+  "name": "PhotoBill Pro",
+  "description": "Professional mobile billing, booking, and management suite for photography, wedding, video, and event businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

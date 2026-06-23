@@ -1,0 +1,31 @@
+name: photobill_pro
+description: A premium professional billing, contract, and invoice management mobile application for wedding photography, videography, and event management businesses.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.5
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  pdf: ^3.10.4
+  printing: ^5.11.0
+  path_provider: ^2.1.1
+  share_plus: ^7.1.0
+  url_launcher: ^6.1.11
+  intl: ^0.18.1
+  fl_chart: ^0.63.0
+  shared_preferences: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
